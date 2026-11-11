@@ -8,24 +8,24 @@ authors = [
   { name = "Keksi", email = "hello@keksi.dev" },
 ]
 dependencies = [
-  "hikari-lightbulb>=3.2.6",
+  "hikari-lightbulb>=3.2.7",
   "hikari[speedups]>=2.6.0",
-  "pydantic-settings>=2.15.0",
+  "pydantic-settings>=2.16.2",
   "tortoise-orm[accel,asyncpg]>=1.1.9",
   "uvloop>=0.23.0",
 ]
 
 [dependency-groups]
 dev = [
-  "commitizen>=4.19.2",
-  "prek>=0.5.5",
-  "ruff>=0.17.1",
-  "rumdl>=0.2.79",
-  "tombi>=1.8.7",
-  "ty>=0.0.89",
+  "commitizen>=4.19.3",
+  "prek>=0.5.10",
+  "ruff>=0.17.4",
+  "rumdl>=0.3.3",
+  "tombi>=1.11.2",
+  "ty>=0.0.100",
 ]
 docs = [
-  "zensical>=0.0.71",
+  "zensical>=0.1.1",
 ]
 
 [tool.commitizen]
