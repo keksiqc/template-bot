@@ -16,7 +16,7 @@ BOT_ENV = "development"
 BOT_CONFIG = "./settings.toml"
 
 [hooks]
-enter = { task = "install" }
+enter = "prek install"
 
 [tasks.install]
 description = "Install dependencies and hooks"
@@ -40,7 +40,6 @@ run = [
 
 [tasks.dev]
 description = "Start the bot"
-depends = ["type"]
 run = "uv run python -OO -m bot"
 
 [tasks.prek]
