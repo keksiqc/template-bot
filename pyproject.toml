@@ -9,23 +9,23 @@ authors = [
 ]
 dependencies = [
   "hikari-lightbulb>=3.2.7",
-  "hikari[speedups]>=2.6.0",
-  "pydantic-settings>=2.16.2",
+  "hikari[speedups]>=2.7.0",
+  "pydantic-settings>=2.16.4",
   "tortoise-orm[accel,asyncpg]>=1.1.9",
   "uvloop>=0.23.0",
 ]
 
 [dependency-groups]
 dev = [
-  "commitizen>=4.19.3",
-  "prek>=0.5.10",
-  "ruff>=0.17.4",
-  "rumdl>=0.3.3",
-  "tombi>=1.11.2",
-  "ty>=0.0.100",
+  "commitizen>=4.20.1",
+  "prek>=0.6.1",
+  "ruff>=0.17.6",
+  "rumdl>=0.3.11",
+  "tombi>=1.11.4",
+  "ty>=1.2.0",
 ]
 docs = [
-  "zensical>=0.1.1",
+  "zensical>=0.1.5",
 ]
 
 [tool.commitizen]
@@ -71,3 +71,7 @@ respect-gitignore = true
 
 [tool.tombi.files]
 exclude = ["uv.lock"]
+
+[tool.uv]
+# hikari-lightbulb 3.2.7 pins hikari~=2.6.0 but works with 2.7.
+override-dependencies = ["hikari>=2.7.0"]
